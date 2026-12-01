@@ -1,0 +1,50 @@
+:root {
+  --navidad-rojo: #9e1b24;
+  --navidad-verde: #1b5e37;
+  --navidad-dorado: #d4af37;
+  --navidad-crema: #fff9f0;
+  --navidad-oscuro: #161b18;
+  --navidad-borde: #e2d5c1;
+}
+
+body {
+  background-color: var(--navidad-crema);
+  color: var(--navidad-oscuro);
+}
+
+.layout-header {
+  background-color: var(--navidad-rojo);
+  color: #ffffff;
+  border-bottom: 3px solid var(--navidad-dorado);
+}
+
+.layout-nav {
+  background-color: var(--navidad-verde);
+}
+
+.layout-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.layout-nav .nav-link:hover {
+  color: var(--navidad-dorado);
+}
+
+.layout-main {
+  background-color: #ffffff;
+  border: 1px solid var(--navidad-borde);
+  border-radius: 8px;
+}
+
+.layout-aside {
+  background-color: #fdf6ea;
+  border: 1px solid var(--navidad-borde);
+  border-radius: 8px;
+}
+
+.layout-footer {
+  background-color: var(--navidad-oscuro);
+  color: #ffffff;
+  border-top: 3px solid var(--navidad-dorado);
+}
